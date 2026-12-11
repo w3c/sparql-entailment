@@ -606,6 +606,12 @@ span.cancast:hover { background-color: #ffa;
         </ul>
       </section>
     </section>
+
+    <section id="conformance">
+      <h2>Conformance</h2>
+    </section>
+<!-- BODY -->
+
     <section id="RDFEntRegime">
       <h2>RDF Entailment Regime</h2>
       <p>RDF entailment is closest to simple entailment in that it provides only a few additional answers.  
@@ -2467,28 +2473,27 @@ _:b2 ex:p ex:o</pre>and the BGP of the query is
       which still preserves graph equivalence. For the RIF entailment regime finiteness and uniqueness follows from the <a href="#RIFFiniteAnswers">safety conditions</a>.</p>
     </section>
 
-    <section id="conformance">
-      <h2>Conformance</h2>
-    </section>
-<!-- BODY -->
     <section id="privacy">
       <h2>Privacy Considerations</h2>
-      <p>TODO</p>
+<p>Entailment regimes only augment the responses returned for queries.  As the results of queries already combine multiple pieces of information from an RDF graph in ways that may be difficult for users to easily comprehend, the only impact on privacy is one of degree and not of kind.  Thus the privacy considerations of SPARQL augmented with entailment regimes is the same as the privacy considerations of SPARQL querying without any augmentation.  See [[SPARQL12-QUERY]] for more information.</p>
     </section>
 
     <section id="security">
       <h2>Security Considerations</h2>
-      <p>TODO</p>
+<p>Entailment regimes only augment the responses returned for queries.  As the results of queries already combine multiple pieces of information from an RDF graph in ways that may be difficult for users to easily comprehend, the only impact on security is one of degree and not of kind.  Thus the security considerations of SPARQL augmented with entailment regimes is the same as the security considerations of SPARQL querying without any augmentation.  See [[SPARQL12-QUERY]] for more information.</p>
     </section>
 
     <section id="internationalization">
       <h2>Internationalization Considerations</h2>
-      <p>TODO</p>                
+<p>Entailment regimes do not change the language of interaction with SPARQL in any way.  So the internationalization considerations of SPARQL augmented with entailment regimes is the same as the internationalization considerations of SPARQL querying without any augmentation.  See  [[SPARQL12-QUERY]] for more information.</p>
     </section>
 
     <section class="appendix informative" id="changes-from-sparql11">
       <h2>Change Log</h2>
-      <p>TODO</p>
+<p>The only major change to this document is to incorporate the changes needed to support
+<a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple terms</a>.
+A few changes were made to fix minor errors in this document and to
+track changes in the definitions in [[RDF12-SEMANTICS]] but these are not substantive changes.</p>
     </section>   
 
     <section id="index"></section>
